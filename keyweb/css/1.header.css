@@ -1,0 +1,165 @@
+
+
+.header-logo {float: left;max-width: 185px;overflow: hidden;max-height: 100px;transition: all 0.3s;}
+
+.header-logo a {float: left;width: 100%;}img.site-logo {max-width: 100%;max-height: 120px;}
+
+/* menu */
+
+.inner-header{
+       display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* Search */
+.flag-language-switch {
+   margin-top: 6px;
+}
+.header-search {float: right;width: 190px;margin-top: 24px;transition: margin-top 0.3s;}
+
+#search-form {width: 150px;box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);margin: 0;border: 1px solid #ddd;float: left;height: 26px;padding: 0px 5px;border-radius: 5px 0 0 5px;}
+
+.search-submit {width: 28px;margin: 0;background-color: #01959f;height: 28px;float: left;border-radius: 0 5px 5px 0;border: none;}
+
+.search-submit i {color: #fff;font-size: 14px;}
+
+@media only screen and (min-width: 1100px) {
+
+.full-header.sticky .header-logo {max-width: 120px;}
+
+.full-header.sticky .main-menu {margin-top: 5px;}
+
+.full-header.sticky .header-search {margin-top: 10px;}
+
+}
+
+@media only screen and (max-width: 1200px) {
+
+.main-menu {float: right;margin-top: 0;margin-left: 0;}
+
+.header-search {margin-top: 0;}
+
+}
+
+@media only screen and (max-width: 1100px) {
+
+.header-logo {max-width: 150px;}
+
+}
+
+@media only screen and (max-width: 900px) {
+
+.left-header-top, .right-header-top {width: 100%;text-align: center;line-height: 16px;font-size: 12px;}
+
+.main-menu {width: 90px;margin-left: 10px;margin-bottom: 10px;}
+.header-right {
+    display: none;
+}
+.full-row.header-top {
+   height: 50px;
+    display: unset !important;
+}
+
+}
+
+
+
+
+
+header.full-row.full-header {
+       background: #09552b;
+    z-index: 9999;
+}.flag-language-switch {     position: relative;
+    width: 146px;
+ }
+.lang-trigger {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 6px 12px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+}
+.lang-trigger:hover { background: rgba(255,255,255,0.1); border-radius: 4px; }
+.current-flag { border-radius: 2px; }
+.arrow-down { transition: transform 0.3s; }
+.lang-trigger.active .arrow-down { transform: rotate(180deg); }
+
+.flag-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 6px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+    min-width: 150px;
+    padding: 8px 0;
+    z-index: 1000;
+}
+.flag-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    color: #fff;
+    cursor: pointer;
+}
+.flag-item:hover { background: #e63946; }
+
+
+
+
+/* ====================== BANNER TRANG SHOP / DANH MỤC SẢN PHẨM ====================== */
+.shop-banner {
+    position: relative;
+    margin-bottom: 40px;
+    overflow: hidden;
+  
+}
+
+.shop-banner .inner-container {
+    position: relative;
+}
+
+.banner-img {
+    width: 100%;
+    height: 500px; /* Chiều cao banner – bạn có thể chỉnh */
+    object-fit: cover;
+    display: block;
+}
+
+
+.banner-title {
+    font-size: 60px;
+    font-weight: 900;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    margin: 0;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .banner-img {
+        height: 400px;
+    }
+
+    .banner-title {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 576px) {
+    .banner-img {
+        height: 300px;
+    }
+
+    .banner-title {
+        font-size: 32px;
+    }
+}

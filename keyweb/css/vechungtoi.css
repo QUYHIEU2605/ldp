@@ -1,0 +1,341 @@
+
+/* ====================== BANNER TOP ====================== */
+.full-banner-archive {
+    position: relative;
+}
+
+.inner-banner-archive img {
+    width: 100%;
+    object-fit: cover;
+}
+
+/* ====================== GIỚI THIỆU SECTION ====================== */
+.gioithieu {
+ 
+    background: #fff;
+}
+
+.inner-gioithieu {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.inler-left {
+    flex: 1 1 40%;
+    min-width: 300px;
+}
+
+.inler-right {
+    flex: 1 1 50%;
+    min-width: 300px;
+}
+
+.inler-right h1 {
+    font-size: 2.8rem;
+    margin-bottom: 25px;
+    line-height: 1.3;
+    color: #000;
+}
+
+.inler-right p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* ====================== LÝ DO CHỌN SECTION ====================== */
+.lydo {
+    padding: 100px 0;
+    background: #f2f2f2;
+}
+
+.lydo-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.subtitle-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.icon-heart img {
+    max-width: 50px;
+}
+
+.red-line {
+    color: #e63946;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.lydo-header h2 {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 1.3;
+}
+
+.red {
+    color: #e63946;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    justify-items: center;
+}
+
+.feature-item {
+    text-align: center;
+    max-width: 360px;
+    transition: transform 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-10px);
+}
+
+.icon-circle {
+    width: 120px;
+    height: 120px;
+    background: #f8f9fa;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+}
+
+.icon-circle img {
+    max-width: 80%;
+}
+
+.feature-item h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.feature-item p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* ====================== HERO SECTION ====================== */
+.hero-gangs {
+    position: relative;
+    background-image: url('https://theme.hstatic.net/200000542971/1001285075/14/img_about_main_order.jpg?v=732');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 80vh;
+    background-attachment: fixed;
+}
+
+.hero-gangs::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.hero-inner {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 900px;
+    color: #ffffff;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 4px 12px rgba(0,0,0,0.7);
+}
+
+.hero-highlight {
+    color: #ff4757;
+    display: block;
+}
+
+.hero-desc {
+    font-size: 1.3rem;
+    line-height: 1.7;
+    margin-bottom: 40px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 16px 32px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    letter-spacing: 1px;
+}
+
+.btn-red {
+    background: #e63946;
+    color: white;
+    border: 2px solid #e63946;
+}
+
+.btn-red:hover {
+    background: #c1121f;
+    transform: translateY(-3px);
+}
+
+.btn-white {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-white:hover {
+    background: white;
+    color: #000;
+}
+
+/* ====================== RESPONSIVE ====================== */
+
+/* Tablet lớn - Desktop nhỏ */
+@media (max-width: 1200px) {
+    .inner-gioithieu {
+        gap: 40px;
+    }
+    .hero-title {
+        font-size: 3rem;
+    }
+    .hero-desc {
+        font-size: 1.2rem;
+    }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  
+    .inner-gioithieu {
+        flex-direction: column;
+        text-align: center;
+    }
+    .inler-left, .inler-right {
+        flex: 1 1 100%;
+    }
+    .inler-right {
+        margin: 0;
+    }
+    .lydo {
+        padding: 80px 0;
+    }
+    .lydo-header h2 {
+        font-size: 2rem;
+    }
+    .hero-gangs {
+        min-height: 70vh;
+    }
+    .hero-title {
+        font-size: 2.8rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .inner-container {
+        padding: 0 15px;
+    }
+    .gioithieu {
+        padding: 50px 0;
+    }
+    .inler-right h1 {
+        font-size: 2.2rem;
+    }
+    .inler-right p {
+        font-size: 1rem;
+    }
+    .lydo {
+        padding: 60px 0;
+    }
+    .lydo-header h2 {
+        font-size: 1.8rem;
+    }
+    .features {
+        gap: 50px;
+    }
+    .hero-gangs {
+        background-attachment: scroll; /* fix parallax trên mobile */
+        min-height: 80vh;
+    }
+    .hero-title {
+        font-size: 24px;
+        text-align: left;
+    }
+    .hero-highlight {
+        font-size: 24px;
+        text-align: left;
+    }
+    .hero-desc {
+        font-size: 1.05rem;
+        text-align: left;
+    }
+    .hero-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .btn {
+        width: 100%;
+        max-width: 250px;
+        padding:11px 9px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 1.9rem;
+    }
+    .hero-desc {
+        font-size: 0.95rem;
+    }
+    .subtitle-wrapper {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .red-line {
+        font-size: 30px;
+    }
+}
